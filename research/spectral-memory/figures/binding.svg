@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="582" viewBox="0 0 1120 582" role="img"><title>Как проверить связь слова со смыслом</title><desc>Measure cue and value separately. Predict how the response to an unseen probe changes after learning. Gray marks zero change.</desc>
+<rect x="0" y="0" width="1120" height="582" rx="20" fill="#f5f9fa" stroke="none"/>
+<text x="40" y="47" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#00786d" font-weight="700" text-anchor="start">02   /   SPECTRAL MEMORY</text>
+<text x="1080" y="47" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#445f72" font-weight="700" text-anchor="end">MODEL   ·   МОДЕЛЬ</text>
+<text x="40" y="99" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#102c43" font-weight="700" text-anchor="start">Как проверить связь слова со смыслом</text>
+<circle cx="55" cy="153" r="16" fill="#102c43"/>
+<text x="55" y="160" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="white" font-weight="700" text-anchor="middle">1</text>
+<text x="86" y="162" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#102c43" font-weight="700" text-anchor="start">До обучения</text>
+<text x="40" y="202" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#445f72" font-weight="400" text-anchor="start">Оценить ключ и смысл</text>
+<circle cx="426" cy="153" r="16" fill="#102c43"/>
+<text x="426" y="160" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="white" font-weight="700" text-anchor="middle">2</text>
+<text x="457" y="162" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#102c43" font-weight="700" text-anchor="start">Запись</text>
+<text x="411" y="202" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#445f72" font-weight="400" text-anchor="start">Связать два образа</text>
+<circle cx="800" cy="153" r="16" fill="#102c43"/>
+<text x="800" y="160" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="white" font-weight="700" text-anchor="middle">3</text>
+<text x="831" y="162" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#102c43" font-weight="700" text-anchor="start">Проверка</text>
+<text x="785" y="202" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#445f72" font-weight="400" text-anchor="start">Новая подсказка q</text>
+<text x="40" y="275" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#00786d" font-weight="700" text-anchor="start">«Лумар»</text>
+<path d="M156 269 L316 269" fill="none" stroke="#d2e0e5" stroke-width="1.5" stroke-dasharray="none" stroke-linecap="round"/>
+<polyline points="156,269.0 157,267.6 158,266.2 159,264.8 160,263.5 161,262.1 162,260.8 163,259.4 164,258.1 165,256.8 166,255.5 167,254.3 168,253.1 169,251.9 170,250.8 171,249.7 172,248.6 173,247.6 174,246.6 175,245.7 176,244.8 177,243.9 178,243.1 179,242.4 180,241.7 181,241.1 182,240.5 183,240.0 184,239.5 185,239.1 186,238.8 187,238.5 188,238.3 189,238.1 190,238.0 191,238.0 192,238.0 193,238.1 194,238.3 195,238.5 196,238.8 197,239.1 198,239.5 199,240.0 200,240.5 201,241.1 202,241.7 203,242.4 204,243.1 205,243.9 206,244.8 207,245.7 208,246.6 209,247.6 210,248.6 211,249.7 212,250.8 213,251.9 214,253.1 215,254.3 216,255.5 217,256.8 218,258.1 219,259.4 220,260.8 221,262.1 222,263.5 223,264.8 224,266.2 225,267.6 226,269.0 227,270.4 228,271.8 229,273.2 230,274.5 231,275.9 232,277.2 233,278.6 234,279.9 235,281.2 236,282.5 237,283.7 238,284.9 239,286.1 240,287.2 241,288.3 242,289.4 243,290.4 244,291.4 245,292.3 246,293.2 247,294.1 248,294.9 249,295.6 250,296.3 251,296.9 252,297.5 253,298.0 254,298.5 255,298.9 256,299.2 257,299.5 258,299.7 259,299.9 260,300.0 261,300.0 262,300.0 263,299.9 264,299.7 265,299.5 266,299.2 267,298.9 268,298.5 269,298.0 270,297.5 271,296.9 272,296.3 273,295.6 274,294.9 275,294.1 276,293.2 277,292.3 278,291.4 279,290.4 280,289.4 281,288.3 282,287.2 283,286.1 284,284.9 285,283.7 286,282.5 287,281.2 288,279.9 289,278.6 290,277.2 291,275.9 292,274.5 293,273.2 294,271.8 295,270.4 296,269.0 297,267.6 298,266.2 299,264.8 300,263.5 301,262.1 302,260.8 303,259.4 304,258.1 305,256.8 306,255.5 307,254.3 308,253.1 309,251.9 310,250.8 311,249.7 312,248.6 313,247.6 314,246.6 315,245.7 316,244.8" fill="none" stroke="#00786d" stroke-width="4"/>
+<text x="340" y="275" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#00786d" font-weight="700" text-anchor="middle">k</text>
+<path d="M365 269 L431 312" fill="none" stroke="#00786d" stroke-width="2.7" stroke-dasharray="none" stroke-linecap="round"/>
+<path d="M419.346 311.568 L431 312" fill="none" stroke="#00786d" stroke-width="2.7" stroke-dasharray="none" stroke-linecap="round"/>
+<path d="M425.897 301.514 L431 312" fill="none" stroke="#00786d" stroke-width="2.7" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="40" y="392" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#b34524" font-weight="700" text-anchor="start">Камень</text>
+<path d="M156 386 L316 386" fill="none" stroke="#d2e0e5" stroke-width="1.5" stroke-dasharray="none" stroke-linecap="round"/>
+<polyline points="156,360.9 157,361.8 158,362.7 159,363.6 160,364.6 161,365.6 162,366.7 163,367.8 164,368.9 165,370.1 166,371.3 167,372.6 168,373.8 169,375.1 170,376.4 171,377.8 172,379.1 173,380.5 174,381.9 175,383.2 176,384.6 177,386.0 178,387.4 179,388.8 180,390.2 181,391.6 182,392.9 183,394.3 184,395.6 185,396.9 186,398.2 187,399.5 188,400.7 189,401.9 190,403.1 191,404.2 192,405.3 193,406.4 194,407.4 195,408.4 196,409.4 197,410.3 198,411.1 199,411.9 200,412.6 201,413.3 202,413.9 203,414.5 204,415.0 205,415.5 206,415.9 207,416.2 208,416.5 209,416.7 210,416.9 211,417.0 212,417.0 213,417.0 214,416.9 215,416.7 216,416.5 217,416.2 218,415.9 219,415.5 220,415.0 221,414.5 222,413.9 223,413.3 224,412.6 225,411.9 226,411.1 227,410.2 228,409.3 229,408.4 230,407.4 231,406.4 232,405.3 233,404.2 234,403.1 235,401.9 236,400.7 237,399.4 238,398.2 239,396.9 240,395.6 241,394.2 242,392.9 243,391.5 244,390.1 245,388.8 246,387.4 247,386.0 248,384.6 249,383.2 250,381.8 251,380.4 252,379.1 253,377.7 254,376.4 255,375.1 256,373.8 257,372.5 258,371.3 259,370.1 260,368.9 261,367.8 262,366.7 263,365.6 264,364.6 265,363.6 266,362.6 267,361.7 268,360.9 269,360.1 270,359.4 271,358.7 272,358.1 273,357.5 274,357.0 275,356.5 276,356.1 277,355.8 278,355.5 279,355.3 280,355.1 281,355.0 282,355.0 283,355.0 284,355.1 285,355.3 286,355.5 287,355.8 288,356.1 289,356.5 290,357.0 291,357.5 292,358.1 293,358.7 294,359.4 295,360.1 296,360.9 297,361.8 298,362.7 299,363.6 300,364.6 301,365.6 302,366.7 303,367.8 304,368.9 305,370.1 306,371.3 307,372.6 308,373.8 309,375.1 310,376.4 311,377.8 312,379.1 313,380.5 314,381.9 315,383.2 316,384.6" fill="none" stroke="#b34524" stroke-width="4"/>
+<text x="340" y="392" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#b34524" font-weight="700" text-anchor="middle">v</text>
+<path d="M365 386 L431 348" fill="none" stroke="#b34524" stroke-width="2.7" stroke-dasharray="none" stroke-linecap="round"/>
+<path d="M425.328 358.189 L431 348" fill="none" stroke="#b34524" stroke-width="2.7" stroke-dasharray="none" stroke-linecap="round"/>
+<path d="M419.34 347.79 L431 348" fill="none" stroke="#b34524" stroke-width="2.7" stroke-dasharray="none" stroke-linecap="round"/>
+<rect x="451" y="240" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="463" cy="252" r="0.0" fill="#00786d"/>
+<rect x="477" y="240" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="489" cy="252" r="6.32107941968341" fill="#00786d"/>
+<rect x="503" y="240" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="515" cy="252" r="7.882257109823455" fill="#00786d"/>
+<rect x="529" y="240" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="541" cy="252" r="3.5079344275234305" fill="#00786d"/>
+<rect x="555" y="240" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="567" cy="252" r="3.5079344275234288" fill="#b34524"/>
+<rect x="581" y="240" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="593" cy="252" r="7.882257109823455" fill="#b34524"/>
+<rect x="607" y="240" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="619" cy="252" r="6.321079419683411" fill="#b34524"/>
+<rect x="451" y="266" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="463" cy="278" r="0.0" fill="#00786d"/>
+<rect x="477" y="266" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="489" cy="278" r="0.34385387740502826" fill="#00786d"/>
+<rect x="503" y="266" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="515" cy="278" r="0.4287787717832367" fill="#00786d"/>
+<rect x="529" y="266" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="541" cy="278" r="0.19082450551569452" fill="#00786d"/>
+<rect x="555" y="266" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="567" cy="278" r="0.1908245055156944" fill="#b34524"/>
+<rect x="581" y="266" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="593" cy="278" r="0.4287787717832367" fill="#b34524"/>
+<rect x="607" y="266" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="619" cy="278" r="0.3438538774050284" fill="#b34524"/>
+<rect x="451" y="292" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="463" cy="304" r="0.0" fill="#00786d"/>
+<rect x="477" y="292" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="489" cy="304" r="5.892300647900173" fill="#b34524"/>
+<rect x="503" y="292" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="515" cy="304" r="7.347578726902732" fill="#b34524"/>
+<rect x="529" y="292" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="541" cy="304" r="3.269980161255888" fill="#b34524"/>
+<rect x="555" y="292" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="567" cy="304" r="3.2699801612558863" fill="#00786d"/>
+<rect x="581" y="292" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="593" cy="304" r="7.347578726902732" fill="#00786d"/>
+<rect x="607" y="292" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="619" cy="304" r="5.892300647900174" fill="#00786d"/>
+<rect x="451" y="318" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="463" cy="330" r="0.0" fill="#00786d"/>
+<rect x="477" y="318" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="489" cy="330" r="7.691432604307761" fill="#b34524"/>
+<rect x="503" y="318" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="515" cy="330" r="9.591059580939298" fill="#b34524"/>
+<rect x="529" y="318" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="541" cy="330" r="4.268423071162541" fill="#b34524"/>
+<rect x="555" y="318" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="567" cy="330" r="4.268423071162538" fill="#00786d"/>
+<rect x="581" y="318" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="593" cy="330" r="9.591059580939298" fill="#00786d"/>
+<rect x="607" y="318" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="619" cy="330" r="7.691432604307762" fill="#00786d"/>
+<rect x="451" y="344" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="463" cy="356" r="0.0" fill="#00786d"/>
+<rect x="477" y="344" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="489" cy="356" r="3.698758933039125" fill="#b34524"/>
+<rect x="503" y="344" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="515" cy="356" r="4.612276948567569" fill="#b34524"/>
+<rect x="529" y="344" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="541" cy="356" r="2.052656348520871" fill="#b34524"/>
+<rect x="555" y="344" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="567" cy="356" r="2.05265634852087" fill="#00786d"/>
+<rect x="581" y="344" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="593" cy="356" r="4.612276948567569" fill="#00786d"/>
+<rect x="607" y="344" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="619" cy="356" r="3.6987589330391253" fill="#00786d"/>
+<rect x="451" y="370" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="463" cy="382" r="0.0" fill="#00786d"/>
+<rect x="477" y="370" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="489" cy="382" r="3.0791556557401916" fill="#00786d"/>
+<rect x="503" y="370" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="515" cy="382" r="3.8396442993793025" fill="#00786d"/>
+<rect x="529" y="370" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="541" cy="382" r="1.708802471115842" fill="#00786d"/>
+<rect x="555" y="370" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="567" cy="382" r="1.7088024711158412" fill="#b34524"/>
+<rect x="581" y="370" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="593" cy="382" r="3.8396442993793025" fill="#b34524"/>
+<rect x="607" y="370" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="619" cy="382" r="3.079155655740192" fill="#b34524"/>
+<rect x="451" y="396" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="463" cy="408" r="0.0" fill="#00786d"/>
+<rect x="477" y="396" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="489" cy="408" r="7.5384032324184265" fill="#00786d"/>
+<rect x="503" y="396" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="515" cy="408" r="9.400235075423604" fill="#00786d"/>
+<rect x="529" y="396" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="541" cy="408" r="4.183498176784333" fill="#00786d"/>
+<rect x="555" y="396" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="567" cy="408" r="4.1834981767843304" fill="#b34524"/>
+<rect x="581" y="396" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="593" cy="408" r="9.400235075423604" fill="#b34524"/>
+<rect x="607" y="396" width="24" height="24" rx="3" fill="#d2e0e5" stroke="none"/>
+<circle cx="619" cy="408" r="7.538403232418428" fill="#b34524"/>
+<text x="542" y="464" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#102c43" font-weight="700" text-anchor="middle">ΔW = η v k*</text>
+<path d="M667 331 L749 331" fill="none" stroke="#102c43" stroke-width="3" stroke-dasharray="none" stroke-linecap="round"/>
+<path d="M739 337 L749 331" fill="none" stroke="#102c43" stroke-width="3" stroke-dasharray="none" stroke-linecap="round"/>
+<path d="M739 325 L749 331" fill="none" stroke="#102c43" stroke-width="3" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="706" y="310" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#445f72" font-weight="700" text-anchor="middle">× q</text>
+<path d="M790 334 L790 258.81" fill="none" stroke="#b34524" stroke-width="10" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="790" cy="258.81" r="7" fill="#b34524"/>
+<path d="M831 334 L831 329.91" fill="none" stroke="#b34524" stroke-width="10" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="831" cy="329.91" r="7" fill="#b34524"/>
+<path d="M872 334 L872 404.09" fill="none" stroke="#b34524" stroke-width="10" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="872" cy="404.09" r="7" fill="#b34524"/>
+<path d="M913 334 L913 425.491" fill="none" stroke="#b34524" stroke-width="10" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="913" cy="425.491" r="7" fill="#b34524"/>
+<path d="M954 334 L954 377.997" fill="none" stroke="#b34524" stroke-width="10" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="954" cy="377.997" r="7" fill="#b34524"/>
+<path d="M995 334 L995 297.373" fill="none" stroke="#b34524" stroke-width="10" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="995" cy="297.373" r="7" fill="#b34524"/>
+<path d="M1036 334 L1036 244.33" fill="none" stroke="#b34524" stroke-width="10" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="1036" cy="244.33" r="7" fill="#b34524"/>
+<path d="M768 334 L1076 334" fill="none" stroke="#445f72" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="921" y="464" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#102c43" font-weight="700" text-anchor="middle">Δy = η v (k* q)</text>
+<rect x="40" y="498" width="1040" height="54" rx="10" fill="#deeeef" stroke="none"/>
+<text x="560" y="533" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#102c43" font-weight="700" text-anchor="middle">Прогноз фиксируется до анализа ответов на новые подсказки.</text>
+</svg>
