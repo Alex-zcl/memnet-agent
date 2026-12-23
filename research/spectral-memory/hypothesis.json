@@ -1,0 +1,89 @@
+{
+  "title": "Spectral associative memory",
+  "version": "0.1",
+  "date": "2026-12-23",
+  "creator": "Alex-zcl",
+  "status": "open hypothesis, not peer reviewed",
+  "empirical_analysis_performed": false,
+  "license": {
+    "text_figures_manifest": "CC-BY-4.0",
+    "python": "MIT",
+    "details": "LICENSE.md"
+  },
+  "documents": {
+    "ru": "README.md",
+    "en": "EN.md",
+    "derivations": "MODEL.md",
+    "tests": "TESTS.md",
+    "references": "EVIDENCE.md"
+  },
+  "demo": {
+    "entrypoint": "demo.py",
+    "requires": [
+      "Python >=3.10",
+      "numpy >=1.24"
+    ],
+    "inputs": "synthetic only",
+    "output": "stdout JSON",
+    "covers": [
+      "A0",
+      "H1 algebra",
+      "H2 readout",
+      "H3 synthetic interference"
+    ],
+    "excludes": [
+      "biological validation"
+    ]
+  },
+  "claims": [
+    {
+      "id": "A0",
+      "type": "identity",
+      "statement": "One entry becomes N squared equal-magnitude entries under a two-sided unitary DFT. Rank is basis invariant.",
+      "limit": "Cannot locate physical plasticity.",
+      "see": "MODEL.md#basis"
+    },
+    {
+      "id": "H1",
+      "type": "hypothesis",
+      "prediction": "Independently measured cue and value predict a low-dimensional response change on held-out pairings.",
+      "metric": "held-out mean squared error",
+      "alternative": "habituation or unconstrained regression",
+      "weakener": "reliable out-of-subspace change or no gain over shuffled pairs",
+      "see": "TESTS.md#h1"
+    },
+    {
+      "id": "H2",
+      "type": "hypothesis",
+      "prediction": "With fixed readout, relative phase gives a signed cosine score. A shared phase shift cancels.",
+      "metric": "projection error, with content log loss as a distinct weaker test",
+      "alternative": "magnitude-only readout or spike timing model",
+      "weakener": "flat signed response under identifiable relative shifts or no transferable predictive gain",
+      "see": "TESTS.md#h2"
+    },
+    {
+      "id": "H3",
+      "type": "model comparison",
+      "prediction": "For orthogonal Fourier keys and independent isotropic unit values, mean squared pre-cleanup interference grows as p-1 for compact binding and is zero for a full matrix.",
+      "metric": "squared retrieval error before cleanup",
+      "alternative": "full matrix, equal budget comparison separately",
+      "limit": "Assumes exact arithmetic and known keys. Does not predict human behavior directly.",
+      "see": "TESTS.md#h3"
+    }
+  ],
+  "data_candidate": {
+    "url": "https://dandiarchive.org/dandiset/000940",
+    "scope": "indirect H2 test only"
+  },
+  "contribution_fields": [
+    "claim_id",
+    "prediction",
+    "alternative",
+    "data_version",
+    "split_unit",
+    "metric",
+    "uncertainty",
+    "negative_results",
+    "limitations"
+  ]
+}

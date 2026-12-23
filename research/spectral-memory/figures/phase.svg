@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="530" viewBox="0 0 1120 530" role="img"><title>Один сдвиг фазы даёт разные прогнозы</title><desc>Signed similarity is cosine for a cue-only phase shift. It is constant for common rotations or a magnitude-only readout.</desc>
+<rect x="0" y="0" width="1120" height="530" rx="20" fill="#f5f9fa" stroke="none"/>
+<text x="40" y="47" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#00786d" font-weight="700" text-anchor="start">03   /   SPECTRAL MEMORY</text>
+<text x="1080" y="47" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#445f72" font-weight="700" text-anchor="end">MODEL   ·   МОДЕЛЬ</text>
+<text x="40" y="99" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#102c43" font-weight="700" text-anchor="start">Один сдвиг фазы даёт разные прогнозы</text>
+<path d="M110 428 L668 428" fill="none" stroke="#d2e0e5" stroke-width="1.7" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="82" y="435" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#102c43" font-weight="400" text-anchor="end">-1</text>
+<path d="M110 299 L668 299" fill="none" stroke="#445f72" stroke-width="1.7" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="82" y="306" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#102c43" font-weight="400" text-anchor="end">0</text>
+<path d="M110 170 L668 170" fill="none" stroke="#d2e0e5" stroke-width="1.7" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="82" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#102c43" font-weight="400" text-anchor="end">1</text>
+<path d="M110 170 L110 428" fill="none" stroke="#d2e0e5" stroke-width="1.2" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="110.0" y="466" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#102c43" font-weight="400" text-anchor="middle">0°</text>
+<path d="M249.5 170 L249.5 428" fill="none" stroke="#d2e0e5" stroke-width="1.2" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="249.5" y="466" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#102c43" font-weight="400" text-anchor="middle">45°</text>
+<path d="M389 170 L389 428" fill="none" stroke="#d2e0e5" stroke-width="1.2" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="389.0" y="466" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#102c43" font-weight="400" text-anchor="middle">90°</text>
+<path d="M528.5 170 L528.5 428" fill="none" stroke="#d2e0e5" stroke-width="1.2" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="528.5" y="466" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#102c43" font-weight="400" text-anchor="middle">135°</text>
+<path d="M668 170 L668 428" fill="none" stroke="#d2e0e5" stroke-width="1.2" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="668.0" y="466" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#102c43" font-weight="400" text-anchor="middle">180°</text>
+<path d="M110 170 L668 170" fill="none" stroke="#00786d" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/>
+<polyline points="110.0,170.0 113.1,170.0 116.2,170.1 119.3,170.2 122.4,170.3 125.5,170.5 128.6,170.7 131.7,171.0 134.8,171.3 137.9,171.6 141.0,172.0 144.1,172.4 147.2,172.8 150.3,173.3 153.4,173.8 156.5,174.4 159.6,175.0 162.7,175.6 165.8,176.3 168.9,177.0 172.0,177.8 175.1,178.6 178.2,179.4 181.3,180.3 184.4,181.2 187.5,182.1 190.6,183.1 193.7,184.1 196.8,185.1 199.9,186.2 203.0,187.3 206.1,188.4 209.2,189.6 212.3,190.8 215.4,192.1 218.5,193.3 221.6,194.6 224.7,196.0 227.8,197.3 230.9,198.7 234.0,200.2 237.1,201.6 240.2,203.1 243.3,204.7 246.4,206.2 249.5,207.8 252.6,209.4 255.7,211.0 258.8,212.7 261.9,214.4 265.0,216.1 268.1,217.8 271.2,219.6 274.3,221.4 277.4,223.2 280.5,225.0 283.6,226.9 286.7,228.7 289.8,230.6 292.9,232.6 296.0,234.5 299.1,236.5 302.2,238.4 305.3,240.4 308.4,242.5 311.5,244.5 314.6,246.5 317.7,248.6 320.8,250.7 323.9,252.8 327.0,254.9 330.1,257.0 333.2,259.1 336.3,261.3 339.4,263.4 342.5,265.6 345.6,267.8 348.7,270.0 351.8,272.2 354.9,274.4 358.0,276.6 361.1,278.8 364.2,281.0 367.3,283.3 370.4,285.5 373.5,287.8 376.6,290.0 379.7,292.2 382.8,294.5 385.9,296.7 389.0,299.0 392.1,301.3 395.2,303.5 398.3,305.8 401.4,308.0 404.5,310.2 407.6,312.5 410.7,314.7 413.8,317.0 416.9,319.2 420.0,321.4 423.1,323.6 426.2,325.8 429.3,328.0 432.4,330.2 435.5,332.4 438.6,334.6 441.7,336.7 444.8,338.9 447.9,341.0 451.0,343.1 454.1,345.2 457.2,347.3 460.3,349.4 463.4,351.5 466.5,353.5 469.6,355.5 472.7,357.6 475.8,359.6 478.9,361.5 482.0,363.5 485.1,365.4 488.2,367.4 491.3,369.3 494.4,371.1 497.5,373.0 500.6,374.8 503.7,376.6 506.8,378.4 509.9,380.2 513.0,381.9 516.1,383.6 519.2,385.3 522.3,387.0 525.4,388.6 528.5,390.2 531.6,391.8 534.7,393.3 537.8,394.9 540.9,396.4 544.0,397.8 547.1,399.3 550.2,400.7 553.3,402.0 556.4,403.4 559.5,404.7 562.6,405.9 565.7,407.2 568.8,408.4 571.9,409.6 575.0,410.7 578.1,411.8 581.2,412.9 584.3,413.9 587.4,414.9 590.5,415.9 593.6,416.8 596.7,417.7 599.8,418.6 602.9,419.4 606.0,420.2 609.1,421.0 612.2,421.7 615.3,422.4 618.4,423.0 621.5,423.6 624.6,424.2 627.7,424.7 630.8,425.2 633.9,425.6 637.0,426.0 640.1,426.4 643.2,426.7 646.3,427.0 649.4,427.3 652.5,427.5 655.6,427.7 658.7,427.8 661.8,427.9 664.9,428.0 668.0,428.0" fill="none" stroke="#b34524" stroke-width="4"/>
+<circle cx="110" cy="170" r="6" fill="#b34524"/>
+<circle cx="249.5" cy="207.783" r="6" fill="#b34524"/>
+<circle cx="389" cy="299" r="6" fill="#b34524"/>
+<circle cx="528.5" cy="390.217" r="6" fill="#b34524"/>
+<circle cx="668" cy="428" r="6" fill="#b34524"/>
+<text x="387" y="506" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#445f72" font-weight="400" text-anchor="middle">Сдвиг фазы / phase shift</text>
+<text x="110" y="144" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#445f72" font-weight="400" text-anchor="start">Сходство / similarity</text>
+<path d="M724 170 L781 170" fill="none" stroke="#00786d" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/>
+<text x="724" y="211" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#00786d" font-weight="700" text-anchor="start">Одинаковый поворот</text>
+<text x="724" y="242" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#102c43" font-weight="400" text-anchor="start">ключа и запроса или</text>
+<text x="724" y="272" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#102c43" font-weight="400" text-anchor="start">чтение по модулю</text>
+<path d="M724 321 L781 321" fill="none" stroke="#b34524" stroke-width="4" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="724" y="363" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#b34524" font-weight="700" text-anchor="start">Поворот запроса</text>
+<text x="724" y="395" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#102c43" font-weight="400" text-anchor="start">при фиксированной</text>
+<text x="724" y="425" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#102c43" font-weight="400" text-anchor="start">оси считывания</text>
+<text x="724" y="465" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#b34524" font-weight="700" text-anchor="start">S = cos(δ)</text>
+</svg>
